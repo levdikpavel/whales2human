@@ -5770,3 +5770,4 @@ Reviewed 2026-12-25 by @DenisKOMAROV in [#2786](https://github.com/DenisSergeevi
 
 2026-12-26 · [#3325](https://github.com/DenisSergeevitch/whales2human/pull/3325) · @eugeneasib with OpenAI Codex · No discovery changed. A single projection fails on reused summaries. The contradiction cannot identify a source or prove recorder movement. [T-3325 evidence](theories/current/ble-common-vector.md).
 
+2026-12-26 · @levdikpavel · [#3245](https://github.com/DenisSergeevitch/whales2human/pull/3245) · No discovery changed. [T-3245 · Across the recorder](theories/current/opposite-drift.md) won 32 of 53 date blocks on reused tracks. The separate later-direction forecast remains inconclusive. The [simultaneous course result](discoveries/shared-course.md) and progress bar stand.
